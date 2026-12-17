@@ -3,14 +3,14 @@ imagePullPolicy: IfNotPresent
 backend:
   image:
     repository: ghcr.io/ayalaf6139-hash/shoplist-backend
-    tag: latest
+    tag: "7ab9182"
 
 stats:
   image:
     repository: ghcr.io/ayalaf6139-hash/shoplist-stats
-    tag: latest
+    tag: "7ab9182"
 
 frontend:
   image:
     repository: ghcr.io/ayalaf6139-hash/shoplist-frontend
-    tag: latest
+    tag: "7ab9182"
