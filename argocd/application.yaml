@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: shoplist
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/ayalaf6139-hash/devops-2027-shoplist.git
+    targetRevision: main
+    path: helm/shoplist
+    helm:
+      valueFiles: [values-registry.yaml]
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: shop
+  syncPolicy:
+    syncOptions: [CreateNamespace=true]
