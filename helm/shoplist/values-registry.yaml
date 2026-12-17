@@ -1,0 +1,16 @@
+imagePullPolicy: IfNotPresent
+
+backend:
+  image:
+    repository: ghcr.io/ayalaf6139-hash/shoplist-backend
+    tag: latest
+
+stats:
+  image:
+    repository: ghcr.io/ayalaf6139-hash/shoplist-stats
+    tag: latest
+
+frontend:
+  image:
+    repository: ghcr.io/ayalaf6139-hash/shoplist-frontend
+    tag: latest
